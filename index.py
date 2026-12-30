@@ -4,7 +4,7 @@ import joblib, numpy as np, pandas as pd
 from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel
 
-B = joblib.load(Path(__file__).resolve().parent.parent / "weather_model.pkl")
+B = joblib.load(Path(__file__).resolve().parent / "weather_model.pkl")
 app = FastAPI(title="Pakistan Weather Predictor")
 
 class Input(BaseModel):
